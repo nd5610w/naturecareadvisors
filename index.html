@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature Care Advisors – Solar Energy Solutions, Kalyanpura, Gujarat</title>
+  <link rel="icon" type="image/jpeg" href="images/favicon.jpg" />
+  <link rel="apple-touch-icon" href="images/favicon.jpg" />
+  <meta name="description" content="Nature Care Advisors offers expert solar panel installation, maintenance, and energy consulting in Kalyanpura, Kadi, Gujarat. Authorized PM Suryaghar Yojna partner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green: #1a7c4f; --green-dark: #145f3c; --green-light: #e8f5ef;
+      --amber: #f5a623; --amber-light: #fff8ec;
+      --text: #1a1a2e; --muted: #6b7280; --border: #e5e7eb;
+      --white: #ffffff; --bg: #f9fafb;
+      --radius: 12px; --shadow: 0 4px 24px rgba(0,0,0,0.08); --shadow-lg: 0 8px 40px rgba(0,0,0,0.14);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); line-height: 1.65; font-size: 16px; }
+
+    /* ── NAVBAR ── */
+    .navbar { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.97); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 1180px; margin: 0 auto; padding: 0 24px; height: 68px; display: flex; align-items: center; justify-content: space-between; }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo-icon { width: 40px; height: 40px; background: var(--green); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 18px; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.2; }
+    .logo-text strong { font-family: 'Poppins', sans-serif; font-size: 15px; color: var(--text); }
+    .logo-text span { font-size: 11px; color: var(--muted); letter-spacing: .3px; }
+    .nav-links { display: flex; align-items: center; gap: 6px; list-style: none; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; padding: 6px 14px; border-radius: 8px; transition: color .2s, background .2s; }
+    .nav-links a:hover { color: var(--green); background: var(--green-light); }
+    .nav-cta { background: var(--green) !important; color: #fff !important; padding: 8px 20px !important; border-radius: 8px !important; }
+    .nav-cta:hover { background: var(--green-dark) !important; }
+    .hamburger { display: none; cursor: pointer; font-size: 22px; color: var(--text); background: none; border: none; }
+
+    /* ── HERO ── */
+    .hero { background: linear-gradient(135deg, #0b2d1e 0%, #1a7c4f 60%, #25a06a 100%); color: #fff; padding: 80px 24px 70px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") repeat; }
+    .hero-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; position: relative; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); padding: 6px 14px; border-radius: 100px; font-size: 12.5px; font-weight: 600; letter-spacing: .4px; margin-bottom: 20px; backdrop-filter: blur(4px); }
+    .hero-badge i { color: var(--amber); }
+    .hero h1 { font-family: 'Poppins', sans-serif; font-size: clamp(30px, 3.8vw, 48px); line-height: 1.18; font-weight: 800; margin-bottom: 18px; }
+    .hero h1 span { color: var(--amber); }
+    .hero p { font-size: 16.5px; line-height: 1.75; color: rgba(255,255,255,0.85); margin-bottom: 32px; max-width: 500px; }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: none; transition: transform .2s, box-shadow .2s; border: none; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-white { background: #fff; color: var(--green); box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+    .btn-white:hover { box-shadow: 0 8px 30px rgba(0,0,0,0.22); }
+    .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.6); }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: #fff; }
+    .btn-green { background: var(--green); color: #fff; box-shadow: 0 4px 16px rgba(26,124,79,.4); }
+    .btn-green:hover { background: var(--green-dark); box-shadow: 0 8px 24px rgba(26,124,79,.5); }
+
+    /* Hero right – real photo */
+    .hero-photo-wrap { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.35); aspect-ratio: 4/3; }
+    .hero-photo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .hero-photo-badge { position: absolute; bottom: 16px; left: 16px; right: 16px; background: rgba(0,0,0,0.6); backdrop-filter: blur(8px); border-radius: 12px; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .hpb-item { text-align: center; }
+    .hpb-num { font-family: 'Poppins', sans-serif; font-size: 20px; font-weight: 700; color: var(--amber); line-height: 1; }
+    .hpb-label { font-size: 11px; color: rgba(255,255,255,0.7); margin-top: 2px; }
+    .hero-trust-row { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; }
+    .trust-badge { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: rgba(255,255,255,0.8); }
+    .trust-badge i { color: var(--amber); }
+
+    /* ── STATS ── */
+    .stats-bar { background: var(--text); padding: 26px 24px; }
+    .stats-inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: center; }
+    .stat-num { font-family: 'Poppins', sans-serif; font-size: 30px; font-weight: 700; color: var(--amber); line-height: 1; }
+    .stat-label { font-size: 13px; color: rgba(255,255,255,.65); margin-top: 4px; }
+
+    /* ── SECTIONS ── */
+    section { padding: 80px 24px; }
+    .section-inner { max-width: 1180px; margin: 0 auto; }
+    .section-tag { display: inline-flex; align-items: center; gap: 6px; background: var(--green-light); color: var(--green); font-size: 12.5px; font-weight: 600; padding: 5px 14px; border-radius: 100px; letter-spacing: .4px; margin-bottom: 14px; }
+    .section-tag i { font-size: 11px; }
+    .section-title { font-family: 'Poppins', sans-serif; font-size: clamp(24px, 3vw, 36px); font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+    .section-sub { font-size: 16px; color: var(--muted); max-width: 560px; line-height: 1.7; }
+    .section-head { margin-bottom: 48px; }
+    .section-head.center { text-align: center; }
+    .section-head.center .section-sub { margin: 0 auto; }
+
+    /* ── SERVICES ── */
+    .services { background: var(--bg); }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .service-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: box-shadow .25s, transform .25s; }
+    .service-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+    .service-card-img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .service-card-body { padding: 26px 24px; }
+    .service-icon { width: 48px; height: 48px; border-radius: 11px; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 16px; }
+    .service-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+    .service-card p { font-size: 14px; color: var(--muted); line-height: 1.7; margin-bottom: 16px; }
+    .service-list { list-style: none; }
+    .service-list li { font-size: 13.5px; color: var(--muted); padding: 5px 0; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--border); }
+    .service-list li:last-child { border: none; }
+    .service-list li i { color: var(--green); font-size: 10px; }
+
+    /* ── PM SURYAGHAR ── */
+    .suryaghar { background: linear-gradient(135deg, #fffdf5 0%, #fff8ec 100%); }
+    .suryaghar-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .suryaghar-steps { display: flex; flex-direction: column; gap: 16px; }
+    .step-item { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid #ffe8b5; border-radius: var(--radius); padding: 16px 18px; }
+    .step-num { width: 36px; height: 36px; min-width: 36px; background: var(--amber); color: #fff; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+    .step-item h4 { font-size: 14.5px; font-weight: 600; margin-bottom: 4px; }
+    .step-item p { font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+    .subsidy-table { background: #fff; border: 1px solid #ffe8b5; border-radius: var(--radius); overflow: hidden; margin-top: 26px; }
+    .subsidy-table-head { background: var(--amber); color: #fff; padding: 13px 20px; font-weight: 600; font-size: 13.5px; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+    .subsidy-row { display: grid; grid-template-columns: 1fr 1fr 1fr; padding: 12px 20px; font-size: 13.5px; border-bottom: 1px solid #ffe8b5; }
+    .subsidy-row:last-child { border: none; }
+    .subsidy-row:nth-child(even) { background: #fff8ec; }
+    .suryaghar-note { display: flex; align-items: flex-start; gap: 10px; background: var(--green-light); border-left: 4px solid var(--green); border-radius: 0 var(--radius) var(--radius) 0; padding: 14px 16px; margin-top: 18px; font-size: 13.5px; color: var(--green-dark); }
+
+    /* ── WHY US ── */
+    .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .why-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px 20px; text-align: center; transition: box-shadow .25s, transform .25s; }
+    .why-card:hover { box-shadow: var(--shadow); transform: translateY(-3px); }
+    .why-icon { width: 54px; height: 54px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; margin: 0 auto 14px; }
+    .why-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .why-card p { font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ── PROCESS ── */
+    .process { background: var(--bg); }
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position: relative; }
+    .process-grid::before { content: ''; position: absolute; top: 32px; left: 10%; right: 10%; height: 2px; background: linear-gradient(90deg, var(--green), var(--amber)); z-index: 0; }
+    .process-card { text-align: center; padding: 28px 18px; position: relative; z-index: 1; }
+    .process-num { width: 60px; height: 60px; background: var(--white); border: 3px solid var(--green); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 700; color: var(--green); }
+    .process-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .process-card p { font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+
+    /* ── GALLERY ── */
+    .gallery { background: var(--bg); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .gallery-item { border-radius: var(--radius); overflow: hidden; position: relative; cursor: pointer; }
+    .gallery-item img { width: 100%; height: 240px; object-fit: cover; display: block; transition: transform .4s; }
+    .gallery-item:hover img { transform: scale(1.05); }
+    .gallery-caption { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(0,0,0,0.7)); padding: 30px 16px 14px; color: #fff; font-size: 13.5px; font-weight: 500; opacity: 0; transition: opacity .3s; }
+    .gallery-item:hover .gallery-caption { opacity: 1; }
+    .gallery-item.tall img { height: 360px; }
+
+    /* ── TESTIMONIALS ── */
+    /* slider replaces grid */
+    .testi-slider-wrap { position: relative; overflow: hidden; }
+    .testi-track { display: flex; transition: transform .45s cubic-bezier(.4,0,.2,1); gap: 24px; }
+    .testi-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); flex: 0 0 calc(33.333% - 16px); min-width: 0; }
+    .testi-stars { color: var(--amber); font-size: 14px; margin-bottom: 12px; }
+    .testi-text { font-size: 14.5px; color: #374151; line-height: 1.75; margin-bottom: 18px; font-style: italic; }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 15px; color: #fff; flex-shrink:0; }
+    .testi-name { font-size: 14.5px; font-weight: 600; }
+    .testi-loc { font-size: 12.5px; color: var(--muted); }
+    .slider-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 30px; }
+    .slider-btn { width: 42px; height: 42px; border-radius: 50%; border: 2px solid var(--border); background: var(--white); color: var(--text); font-size: 16px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: border-color .2s, background .2s, color .2s; }
+    .slider-btn:hover { border-color: var(--green); background: var(--green); color: #fff; }
+    .slider-dots { display: flex; gap: 7px; }
+    .slider-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--border); cursor: pointer; transition: background .2s, transform .2s; border: none; padding: 0; }
+    .slider-dot.active { background: var(--green); transform: scale(1.3); }
+    @media (max-width: 768px) { .testi-card { flex: 0 0 calc(100% - 0px); } }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--bg); }
+    .contact-layout { display: grid; grid-template-columns: 1fr 1.3fr; gap: 56px; align-items: start; }
+    .contact-info h3 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+    .contact-info > p { font-size: 15px; color: var(--muted); margin-bottom: 28px; line-height: 1.7; }
+    .contact-items { display: flex; flex-direction: column; gap: 14px; }
+    .contact-item { display: flex; align-items: flex-start; gap: 14px; }
+    .ci-icon { width: 42px; height: 42px; min-width: 42px; background: var(--green-light); color: var(--green); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .ci-label { font-size: 11.5px; color: var(--muted); font-weight: 500; text-transform: uppercase; letter-spacing: .4px; }
+    .ci-value { font-size: 15px; font-weight: 600; color: var(--text); text-decoration: none; }
+    .ci-value:hover { color: var(--green); }
+    .contact-form { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 34px; }
+    .contact-form h3 { font-size: 20px; font-weight: 700; margin-bottom: 22px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+    .form-group label { font-size: 13.5px; font-weight: 600; color: #374151; }
+    .form-group input, .form-group select, .form-group textarea { padding: 11px 14px; border: 1.5px solid var(--border); border-radius: 9px; font-size: 14px; font-family: inherit; color: var(--text); background: var(--white); outline: none; transition: border-color .2s; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--green); }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-note { font-size: 12.5px; color: var(--muted); margin-bottom: 16px; }
+    .form-note i { color: var(--green); }
+    .wa-submit { width: 100%; padding: 14px; background: #25D366; color: #fff; border: none; border-radius: 10px; font-size: 15.5px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; transition: background .2s, transform .2s; font-family: inherit; }
+    .wa-submit:hover { background: #128C7E; transform: translateY(-2px); }
+
+    /* ── MAP ── */
+    .map-section { padding: 0; }
+    .map-section iframe { width: 100%; height: 300px; border: none; display: block; }
+
+    /* ── FOOTER ── */
+    footer { background: var(--text); color: rgba(255,255,255,.75); padding: 56px 24px 26px; }
+    .footer-inner { max-width: 1180px; margin: 0 auto; }
+    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .footer-brand p { font-size: 14px; line-height: 1.75; margin: 12px 0 18px; color: rgba(255,255,255,.6); }
+    .footer-social { display: flex; gap: 10px; }
+    .social-btn { width: 36px; height: 36px; background: rgba(255,255,255,.08); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.7); font-size: 15px; text-decoration: none; transition: background .2s, color .2s; }
+    .social-btn:hover { background: var(--green); color: #fff; }
+    .footer-col h4 { color: #fff; font-size: 14px; font-weight: 700; margin-bottom: 14px; }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+    .footer-col ul a { color: rgba(255,255,255,.6); font-size: 13.5px; text-decoration: none; transition: color .2s; }
+    .footer-col ul a:hover { color: var(--amber); }
+    .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding-top: 22px; font-size: 13px; color: rgba(255,255,255,.4); flex-wrap: wrap; gap: 8px; }
+    .footer-bottom a { color: var(--amber); text-decoration: none; }
+
+    /* ── WHATSAPP FLOAT ── */
+    .wa-float { position: fixed; bottom: 26px; right: 26px; z-index: 999; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 26px; text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,.5); transition: transform .2s, box-shadow .2s; }
+    .wa-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,.65); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .services-grid, .why-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid { grid-template-columns: repeat(2, 1fr); }
+      .process-grid::before { display: none; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .suryaghar-layout { grid-template-columns: 1fr; gap: 36px; }
+      #industrial .section-inner > div { grid-template-columns: 1fr !important; gap: 32px !important; }
+      .contact-layout { grid-template-columns: 1fr; gap: 36px; }
+      /* slider handles mobile natively */
+      .stats-inner { grid-template-columns: repeat(2, 1fr); }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-top { grid-template-columns: 1fr; gap: 26px; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .gallery-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 520px) {
+      .services-grid, .why-grid, .process-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<a class="wa-float" href="https://wa.me/918469991098" target="_blank" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <img src="images/logo.jpg" alt="Nature Care Advisors" style="height:52px;width:auto;display:block;" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#suryaghar">PM Suryaghar</a></li>
+      <li><a href="#industrial">Industrial</a></li>
+      <li><a href="#gallery">Our Work</a></li>
+      <li><a href="#why-us">About Us</a></li>
+      <li><a href="#contact" class="nav-cta">Get Free Quote</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleNav()"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">
+        <i class="fa-solid fa-star"></i>
+        Authorized PM Suryaghar Yojna Partner
+      </div>
+      <h1>Power Your Home with <span>Clean Solar</span> Energy</h1>
+      <p>Nature Care Advisors brings expert solar panel installation, maintenance, and energy consulting to homes and businesses across Kalyanpura, Kadi, Gujarat.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-white"><i class="fa-solid fa-bolt"></i> Get Free Quote</a>
+        <a href="#suryaghar" class="btn btn-outline"><i class="fa-solid fa-indian-rupee-sign"></i> Check Subsidy</a>
+      </div>
+      <div class="hero-trust-row">
+        <div class="trust-badge"><i class="fa-solid fa-shield-halved"></i> Govt. Registered</div>
+        <div class="trust-badge"><i class="fa-solid fa-check-circle"></i> Certified Installers</div>
+        <div class="trust-badge"><i class="fa-solid fa-headset"></i> Local Gujarat Team</div>
+      </div>
+    </div>
+    <!-- Real project photo -->
+    <div class="hero-photo-wrap">
+      <img src="images/solar-rooftop-residential.webp" alt="Solar panel installation by Nature Care Advisors, Gujarat" loading="eager" />
+      <div class="hero-photo-badge">
+        <div class="hpb-item"><div class="hpb-num">500+</div><div class="hpb-label">Installations</div></div>
+        <div class="hpb-item"><div class="hpb-num">₹78K</div><div class="hpb-label">Max Subsidy</div></div>
+        <div class="hpb-item"><div class="hpb-num">8+</div><div class="hpb-label">Years Experience</div></div>
+        <div class="hpb-item"><div class="hpb-num">4.9★</div><div class="hpb-label">Rating</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner" style="grid-template-columns:repeat(3,1fr);">
+    <div class="stat-item"><div class="stat-num">500+</div><div class="stat-label">Successful Installations</div></div>
+    <div class="stat-item"><div class="stat-num">2 MW+</div><div class="stat-label">Clean Energy Generated</div></div>
+    <div class="stat-item"><div class="stat-num">4.9 ★</div><div class="stat-label">Google Rating (11 Reviews)</div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> What We Do</div>
+      <h2 class="section-title">Comprehensive Solar Solutions<br>Under One Roof</h2>
+      <p class="section-sub">From initial assessment to ongoing maintenance, our certified team handles everything so you don't have to.</p>
+    </div>
+    <div class="services-grid">
+      <!-- Card 1 – Installation -->
+      <div class="service-card">
+        <img src="images/solar-ground-mount.webp" alt="Solar panel installation by Nature Care Advisors" class="service-card-img" loading="lazy" />
+        <div class="service-card-body">
+          <div class="service-icon" style="background:var(--green-light);color:var(--green);"><i class="fa-solid fa-solar-panel"></i></div>
+          <h3>Solar Panel Installation</h3>
+          <p>End-to-end rooftop &amp; ground-mount solar installation for homes, shops, factories and societies using Tier-1 certified panels.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-circle"></i> Site survey &amp; feasibility study</li>
+            <li><i class="fa-solid fa-circle"></i> Custom system design &amp; layout</li>
+            <li><i class="fa-solid fa-circle"></i> Structural mounting &amp; wiring</li>
+            <li><i class="fa-solid fa-circle"></i> Net metering &amp; DISCOM approval</li>
+            <li><i class="fa-solid fa-circle"></i> Commissioning &amp; handover</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Card 2 – Maintenance -->
+      <div class="service-card">
+        <img src="images/solar-inverter-clean.webp" alt="Solar inverter installation" class="service-card-img" loading="lazy" />
+        <div class="service-card-body">
+          <div class="service-icon" style="background:var(--amber-light);color:var(--amber);"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Maintenance &amp; AMC</h3>
+          <p>Scheduled maintenance and Annual Maintenance Contracts to keep your solar system performing at peak efficiency year-round.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-circle"></i> Panel cleaning &amp; inspection</li>
+            <li><i class="fa-solid fa-circle"></i> Inverter health check</li>
+            <li><i class="fa-solid fa-circle"></i> Performance monitoring</li>
+            <li><i class="fa-solid fa-circle"></i> Fault diagnosis &amp; repair</li>
+            <li><i class="fa-solid fa-circle"></i> Annual savings summary report</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Card 3 – Consulting -->
+      <div class="service-card">
+        <img src="images/solar-inverter-wiring.webp" alt="Solar inverter and DCDB ACDB wiring" class="service-card-img" loading="lazy" />
+        <div class="service-card-body">
+          <div class="service-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>Energy Consulting</h3>
+          <p>Expert guidance to identify the right solar system size, financing options, and maximum subsidy eligibility for your property.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-circle"></i> Energy audit &amp; load analysis</li>
+            <li><i class="fa-solid fa-circle"></i> ROI &amp; payback calculation</li>
+            <li><i class="fa-solid fa-circle"></i> PM Suryaghar subsidy filing</li>
+            <li><i class="fa-solid fa-circle"></i> Bank loan documentation support</li>
+            <li><i class="fa-solid fa-circle"></i> Post-installation optimisation</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PM SURYAGHAR -->
+<section class="suryaghar" id="suryaghar">
+  <div class="section-inner">
+    <div class="suryaghar-layout">
+      <div>
+        <div class="section-tag"><i class="fa-solid fa-landmark"></i> Government Scheme</div>
+        <h2 class="section-title">PM Suryaghar Yojna — We Handle It All</h2>
+        <p class="section-sub">As an authorized partner, we simplify every step of securing your government subsidy — from paperwork to final disbursement.</p>
+        <div style="margin-top:28px;">
+          <div class="suryaghar-note">
+            <i class="fa-solid fa-info-circle" style="margin-top:2px;"></i>
+            <span>Central government subsidy of up to <strong>₹78,000</strong> available for eligible households. Additional Gujarat state subsidy may apply. Contact us to find out the exact amount for your property.</span>
+          </div>
+          <a href="#contact" class="btn btn-amber" style="margin-top:18px;display:inline-flex;">
+            <i class="fa-solid fa-indian-rupee-sign"></i> Check Your Subsidy — Free
+          </a>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:13.5px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--amber);margin-bottom:16px;">How We Help You Apply</p>
+        <div class="suryaghar-steps">
+          <div class="step-item">
+            <div class="step-num">1</div>
+            <div><h4>Free Consultation &amp; Site Survey</h4><p>Our expert visits your property and performs a complete shadow &amp; roof analysis to design the ideal system.</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">2</div>
+            <div><h4>Document Collection &amp; Portal Registration</h4><p>We handle your PM Suryaghar portal registration, upload documents, and track application status on your behalf.</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">3</div>
+            <div><h4>Professional Installation</h4><p>Certified technicians install the system. Net meter applied and commissioned with full DISCOM approval.</p></div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">4</div>
+            <div><h4>Subsidy Disbursement</h4><p>Post-inspection, subsidy is credited directly to your bank account. We follow up until you receive every rupee.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INDUSTRIAL SOLAR -->
+<section id="industrial" style="background:linear-gradient(135deg,#0b2d1e 0%,#1a7c4f 60%,#25a06a 100%);color:#fff;padding:80px 24px;">
+  <div class="section-inner">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;">
+      <!-- Left -->
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.25);padding:5px 14px;border-radius:100px;font-size:12.5px;font-weight:600;letter-spacing:.4px;margin-bottom:18px;">
+          <i class="fa-solid fa-industry" style="color:var(--amber);"></i> Industrial &amp; Commercial Solar
+        </div>
+        <h2 style="font-family:'Poppins',sans-serif;font-size:clamp(26px,3vw,38px);font-weight:800;line-height:1.2;margin-bottom:16px;">
+          Reduce Your Factory's <span style="color:var(--amber);">Electricity Cost</span> Significantly
+        </h2>
+        <p style="font-size:16px;color:rgba(255,255,255,0.85);line-height:1.75;margin-bottom:28px;">
+          High industrial electricity tariffs are one of the biggest overhead costs for factories in Gujarat. A rooftop solar plant is the most reliable way to cut that cost — with fast payback and long-term returns running into crores.
+        </p>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:32px;">
+          <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.1);border-radius:12px;padding:16px 18px;">
+            <div style="width:40px;height:40px;min-width:40px;background:var(--amber);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;"><i class="fa-solid fa-arrow-trend-down"></i></div>
+            <div>
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">60%–80% Reduction in Electricity Bills</div>
+              <div style="font-size:13.5px;color:rgba(255,255,255,0.75);">Industrial solar plants directly offset your DISCOM tariff, cutting your monthly power bill by more than half from day one.</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.1);border-radius:12px;padding:16px 18px;">
+            <div style="width:40px;height:40px;min-width:40px;background:var(--amber);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+            <div>
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">Estimated Savings Up to ₹1 Crore Over Panel Lifetime</div>
+              <div style="font-size:13.5px;color:rgba(255,255,255,0.75);">Over 25 years of panel life, a medium-size industrial plant can generate savings running into crores — a genuine long-term asset for your business.</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.1);border-radius:12px;padding:16px 18px;">
+            <div style="width:40px;height:40px;min-width:40px;background:var(--amber);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;"><i class="fa-solid fa-file-invoice"></i></div>
+            <div>
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">Loan Support &amp; Full Paperwork Handled</div>
+              <div style="font-size:13.5px;color:rgba(255,255,255,0.75);">Our team manages DISCOM approvals, net metering, government documentation and bank loan processing — you focus on your business.</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:14px;background:rgba(255,255,255,0.1);border-radius:12px;padding:16px 18px;">
+            <div style="width:40px;height:40px;min-width:40px;background:var(--amber);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:18px;color:#fff;"><i class="fa-solid fa-bolt"></i></div>
+            <div>
+              <div style="font-weight:700;font-size:15px;margin-bottom:4px;">Fast Installation &amp; On-Time Commissioning</div>
+              <div style="font-size:13.5px;color:rgba(255,255,255,0.75);">Our experienced industrial team ensures minimal disruption to your operations with structured project timelines and efficient execution.</div>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn" style="background:var(--amber);color:#fff;box-shadow:0 4px 16px rgba(245,166,35,.4);">
+          <i class="fa-solid fa-industry"></i> Get Industrial Solar Quote
+        </a>
+      </div>
+      <!-- Right – warranty cards -->
+      <div>
+        <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:20px;padding:30px;margin-bottom:20px;">
+          <div style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:var(--amber);margin-bottom:18px;"><i class="fa-solid fa-shield-halved"></i> &nbsp;What We Guarantee</div>
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(255,255,255,0.08);border-radius:10px;">
+              <i class="fa-solid fa-circle-check" style="color:var(--amber);font-size:22px;min-width:22px;"></i>
+              <div>
+                <div style="font-weight:700;font-size:15px;">25-Year Performance Warranty</div>
+                <div style="font-size:13px;color:rgba(255,255,255,0.7);margin-top:3px;">Tier-1 panels guaranteed to perform for 25 years, protecting your investment long-term.</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(255,255,255,0.08);border-radius:10px;">
+              <i class="fa-solid fa-circle-check" style="color:var(--amber);font-size:22px;min-width:22px;"></i>
+              <div>
+                <div style="font-weight:700;font-size:15px;">5-Year Free Service Warranty</div>
+                <div style="font-size:13px;color:rgba(255,255,255,0.7);margin-top:3px;">All inverters and electrical components covered with 5-year onsite service warranty at no extra cost.</div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(255,255,255,0.08);border-radius:10px;">
+              <i class="fa-solid fa-circle-check" style="color:var(--amber);font-size:22px;min-width:22px;"></i>
+              <div>
+                <div style="font-weight:700;font-size:15px;">Expert Technical Support</div>
+                <div style="font-size:13px;color:rgba(255,255,255,0.7);margin-top:3px;">Dedicated post-installation support via phone and site visits. Your system's uptime is our responsibility.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Mini ROI box -->
+        <div style="background:var(--amber);border-radius:16px;padding:22px 24px;">
+          <div style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:rgba(0,0,0,0.6);margin-bottom:12px;">Typical Industrial ROI</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+            <div style="background:rgba(255,255,255,0.3);border-radius:10px;padding:12px 14px;">
+              <div style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1;">3–5 yrs</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.85);margin-top:4px;">Payback Period</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.3);border-radius:10px;padding:12px 14px;">
+              <div style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1;">20%+</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.85);margin-top:4px;">Annual ROI</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.3);border-radius:10px;padding:12px 14px;">
+              <div style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1;">25 yrs</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.85);margin-top:4px;">Panel Lifespan</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.3);border-radius:10px;padding:12px 14px;">
+              <div style="font-family:'Poppins',sans-serif;font-size:22px;font-weight:800;color:#fff;line-height:1;">₹1 Cr+</div>
+              <div style="font-size:12px;color:rgba(255,255,255,0.85);margin-top:4px;">Lifetime Savings</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us">
+  <div class="section-inner">
+    <div class="section-head center">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> Why Choose Us</div>
+      <h2 class="section-title">Local Experts You Can Trust</h2>
+      <p class="section-sub">We're not a big corporate — we're your neighbours, committed to clean energy for Kalyanpura and all of Gujarat.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon" style="background:var(--green-light);color:var(--green);"><i class="fa-solid fa-map-location-dot"></i></div>
+        <h4>Local Gujarat Team</h4>
+        <p>Based in Kalyanpura, Kadi, we know the local grid, DISCOM requirements, and Gujarat subsidy rules inside out.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:var(--amber-light);color:var(--amber);"><i class="fa-solid fa-certificate"></i></div>
+        <h4>Certified &amp; Authorized</h4>
+        <p>MNRE-empanelled installers. Authorized PM Suryaghar partner. All work done with proper permits and approvals.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:#eef2ff;color:#4f46e5;"><i class="fa-solid fa-shield-halved"></i></div>
+        <h4>25-Year Panel Warranty</h4>
+        <p>We use only Tier-1 panels with 25-year performance warranty. Inverters carry 5-year onsite warranty.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon" style="background:#fce7f3;color:#db2777;"><i class="fa-solid fa-headset"></i></div>
+        <h4>Post-Installation Support</h4>
+        <p>Dedicated support via phone and WhatsApp. AMC plans available to keep your system running optimally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="section-inner">
+    <div class="section-head center">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> Our Process</div>
+      <h2 class="section-title">From Inquiry to Installation in 4 Steps</h2>
+      <p class="section-sub">A simple, transparent process — no hidden fees, no jargon, just results.</p>
+    </div>
+    <div class="process-grid">
+      <div class="process-card">
+        <div class="process-num">01</div>
+        <h4>Free Site Assessment</h4>
+        <p>We visit your home or business for a no-cost solar feasibility assessment and energy audit.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">02</div>
+        <h4>Customised Proposal</h4>
+        <p>Detailed quote with system size, expected savings, ROI, and full subsidy breakdown.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">03</div>
+        <h4>Installation &amp; Approvals</h4>
+        <p>Our team installs the system, files all paperwork with DISCOM, and activates net metering.</p>
+      </div>
+      <div class="process-card">
+        <div class="process-num">04</div>
+        <h4>Go Live &amp; Save</h4>
+        <p>Your system is live! Watch your electricity bills drop every month while we monitor performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY – Our Real Installations -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <div class="section-head center">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> Our Work</div>
+      <h2 class="section-title">Real Installations Across Gujarat</h2>
+      <p class="section-sub">Every project you see below was installed and commissioned by our team.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall">
+        <img src="images/solar-elevated-mount.webp" alt="Ground-mounted elevated solar structure, Gujarat" loading="lazy" />
+        <div class="gallery-caption">Elevated Ground-Mount Structure, Gujarat</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/solar-ground-mount.webp" alt="Ground-mounted solar panels, Kalyanpura" loading="lazy" />
+        <div class="gallery-caption">Ground-Mounted System, Kalyanpura</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/solar-rooftop-ahmedabad.webp" alt="Rooftop solar installation, Ahmedabad Gujarat" loading="lazy" />
+        <div class="gallery-caption">Rooftop Installation, Ahmedabad, Gujarat</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/solar-rooftop-residential.webp" alt="Residential rooftop solar panels, Gujarat" loading="lazy" />
+        <div class="gallery-caption">Residential Rooftop, Gujarat</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/solar-inverter-clean.webp" alt="Solar inverter and DCDB ACDB installation" loading="lazy" />
+        <div class="gallery-caption">Inverter &amp; DCDB/ACDB Setup</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/solar-inverter-wiring.webp" alt="Solar inverter wiring installation" loading="lazy" />
+        <div class="gallery-caption">Inverter Installation &amp; Wiring</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-head center">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> Customer Stories</div>
+      <h2 class="section-title">Trusted by Families &amp; Businesses<br>Across Gujarat</h2>
+    </div>
+    <div class="testi-slider-wrap">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"We installed a 3 kW rooftop system through Nature Care Advisors and are extremely happy. Nagjibhai guided us at every step and the installation was completed in just 2 days. Our electricity bill dropped from ₹3,500 to almost zero!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--green);">RP</div>
+            <div><div class="testi-name">Ramesh Patel</div><div class="testi-loc">Kalyanpura, Kadi · 3 kW Residential</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"PM Suryaghar Yojna subsidy process was so easy with Nature Care. They handled all the paperwork and my subsidy was credited within 5 weeks. Very trustworthy team."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#e67e22;">BS</div>
+            <div><div class="testi-name">Bhavna Shah</div><div class="testi-loc">Kalyanpura · PM Suryaghar Beneficiary</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Got a 5 kW commercial system installed for my shop. ROI calculation done by their team was accurate — saving ₹6,000 every month. Professional work and great after-sale support."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#8e44ad;">JM</div>
+            <div><div class="testi-name">Jayesh Modi</div><div class="testi-loc">Mehsana · 5 kW Commercial</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Ishwarbhai and team are very responsive and honest. No hidden charges, installation was clean and tidy. Our society of 12 flats now runs on solar. Highly recommend."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#16a085;">SY</div>
+            <div><div class="testi-name">Sunita Yadav</div><div class="testi-loc">Gandhinagar · Housing Society</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Best solar company in Kadi area. I called 4 companies before finalising NCA — their price was fair and they were the only ones who did a proper site survey before quoting. 10/10."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:var(--amber);">DP</div>
+            <div><div class="testi-name">Dhruv Patel</div><div class="testi-loc">Ahmedabad · 4 kW Rooftop</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Nagjibhai visited our farm and suggested the right system size. 10 kW agri pump system installed perfectly. Now irrigation cost has reduced by 80%. Very happy with Nature Care."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#2980b9;">KS</div>
+            <div><div class="testi-name">Kiritbhai Solanki</div><div class="testi-loc">Kadi · 10 kW Agricultural</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Excellent work and very professional team. The panels, inverter, and wiring quality is top-class. AMC plan is very affordable too. Will recommend to all my friends and family."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#c0392b;">MD</div>
+            <div><div class="testi-name">Manisha Desai</div><div class="testi-loc">Viramgam · Residential System</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The energy audit they did for my factory revealed we were overpaying by ₹22,000/month. After their 15 kW installation we are saving massively. Worth every rupee invested."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#27ae60;">PP</div>
+            <div><div class="testi-name">Priyanka Panchal</div><div class="testi-loc">Sabarkantha · 15 kW Industrial</div></div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"From first call to final commissioning — the entire process was smooth. Net meter was activated in 3 weeks. Ishwarbhai is very knowledgeable and patient with all our questions."</p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background:#6c5ce7;">NJ</div>
+            <div><div class="testi-name">Nilesh Joshi</div><div class="testi-loc">Mahesana · 2 kW Residential</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="slider-btn" onclick="testiSlide(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+      <div class="slider-dots" id="testiDots"></div>
+      <button class="slider-btn" onclick="testiSlide(1)"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-inner">
+    <div class="section-head">
+      <div class="section-tag"><i class="fa-solid fa-circle-dot"></i> Get In Touch</div>
+      <h2 class="section-title">Start Your Solar Journey Today</h2>
+      <p class="section-sub">Fill the form — it opens WhatsApp with your details pre-filled. We'll call back within 2 hours.</p>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info">
+        <h3>Nature Care Advisors</h3>
+        <p>Your trusted solar partner in Kalyanpura, Kadi. We're here to answer every question and guide you to the best solution.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="ci-label">Address</div>
+              <div class="ci-value">Patel Complex, A-10, Vimal Road,<br>near Kalyanpura, Kadi, Gujarat 384445</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="ci-label">Phone / WhatsApp</div>
+              <a class="ci-value" href="tel:+918469991098">+91 84699 91098</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="ci-label">Alternate Phone</div>
+              <a class="ci-value" href="tel:+919879240512">+91 98792 40512</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <div class="ci-label">Email</div>
+              <a class="ci-value" href="mailto:naturecare.gujarat@gmail.com">naturecare.gujarat@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <div class="ci-label">Working Hours</div>
+              <div class="ci-value">Mon – Sat, 9:00 AM – 6:00 PM</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <div class="ci-label">WhatsApp</div>
+              <a class="ci-value" href="https://wa.me/918469991098" target="_blank">Chat with us now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form">
+        <h3>Request a Free Quote</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="f-name" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label>Mobile Number *</label>
+            <input type="tel" id="f-phone" placeholder="+91 98xxx xxxxx" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Property Type</label>
+            <select id="f-type">
+              <option value="">Select type…</option>
+              <option>Residential (Home)</option>
+              <option>Commercial / Shop</option>
+              <option>Industrial / Factory</option>
+              <option>Society / Apartment</option>
+              <option>Agricultural</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Approx. Monthly Bill</label>
+            <select id="f-bill">
+              <option value="">Select range…</option>
+              <option>₹1,000 – ₹5,000</option>
+              <option>₹5,000 – ₹10,000</option>
+              <option>₹10,000 – ₹15,000</option>
+              <option>₹15,000 – ₹25,000</option>
+              <option>More than ₹25,000</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>System Size Needed (kW)</label>
+            <select id="f-kw">
+              <option value="">Not sure / Need advice</option>
+              <option>1 kW</option>
+              <option>2 kW</option>
+              <option>3 kW</option>
+              <option>4 kW</option>
+              <option>5 kW</option>
+              <option>6–10 kW</option>
+              <option>10–20 kW</option>
+              <option>More than 20 kW</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message / Specific Requirement</label>
+            <textarea id="f-msg" placeholder="E.g. I want to know about PM Suryaghar Yojna subsidy…" style="min-height:70px;"></textarea>
+          </div>
+        </div>
+        <p class="form-note"><i class="fa-solid fa-lock"></i> Submitting opens WhatsApp with your details pre-filled. We reply within 2 hours.</p>
+        <button class="wa-submit" onclick="submitWhatsApp()">
+          <i class="fa-brands fa-whatsapp" style="font-size:20px;"></i> Send via WhatsApp — Get Free Quote
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE MAP -->
+<div class="map-section">
+  <iframe
+    src="https://maps.google.com/maps?q=23.1279614,72.1920077&z=17&output=embed"
+    allowfullscreen
+    loading="lazy"
+    title="Nature Care Advisors Location Map">
+  </iframe>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="images/logo.jpg" alt="Nature Care Advisors" style="height:48px;width:auto;display:block;border-radius:6px;" />
+        <p>Providing clean, affordable solar energy solutions to homes and businesses in Kalyanpura, Kadi, Gujarat. Authorized PM Suryaghar Yojna partner.</p>
+        <a class="social-btn" href="https://wa.me/918469991098" target="_blank" style="margin-top:4px;" title="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Solar Panel Installation</a></li>
+          <li><a href="#services">Maintenance &amp; AMC</a></li>
+          <li><a href="#services">Energy Consulting</a></li>
+          <li><a href="#suryaghar">PM Suryaghar Yojna</a></li>
+          <li><a href="#contact">Net Metering Help</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#why-us">About Us</a></li>
+          <li><a href="#gallery">Our Work</a></li>
+          <li><a href="#process">How It Works</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+918469991098">+91 84699 91098</a></li>
+          <li><a href="tel:+919879240512">+91 98792 40512</a></li>
+          <li><a href="mailto:naturecare.gujarat@gmail.com">naturecare.gujarat@gmail.com</a></li>
+          <li><a href="https://wa.me/918469991098" target="_blank">WhatsApp Us</a></li>
+          <li><a href="#">Patel Complex, A-10, Vimal Road,<br>Kalyanpura, Kadi, Gujarat 384445</a></li>
+          <li><a href="#">Mon–Sat, 9AM–6PM</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 Nature Care Advisors. All rights reserved.</span>
+      <span>Made with <span style="color:#ef4444;">♥</span> in Gujarat &nbsp;·&nbsp; <a href="#">Privacy Policy</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Testimonial Slider
+  (function() {
+    const track = document.getElementById('testiTrack');
+    const dotsWrap = document.getElementById('testiDots');
+    if (!track) return;
+    const cards = track.querySelectorAll('.testi-card');
+    const total = cards.length;
+    let perView = window.innerWidth <= 768 ? 1 : 3;
+    let current = 0;
+    const pages = Math.ceil(total / perView);
+
+    // Build dots
+    for (let i = 0; i < pages; i++) {
+      const d = document.createElement('button');
+      d.className = 'slider-dot' + (i === 0 ? ' active' : '');
+      d.onclick = () => goTo(i);
+      dotsWrap.appendChild(d);
+    }
+
+    function goTo(page) {
+      current = (page + pages) % pages;
+      const cardW = cards[0].offsetWidth + 24; // gap 24
+      track.style.transform = `translateX(-${current * perView * cardW}px)`;
+      dotsWrap.querySelectorAll('.slider-dot').forEach((d,i) => d.classList.toggle('active', i === current));
+    }
+
+    window.testiSlide = (dir) => goTo(current + dir);
+    window.addEventListener('resize', () => {
+      perView = window.innerWidth <= 768 ? 1 : 3;
+      goTo(0);
+    });
+
+    // Auto-play every 4s
+    setInterval(() => goTo(current + 1), 4000);
+  })();
+
+  function toggleNav() {
+    const nav = document.querySelector('.nav-links');
+    if (nav.style.display === 'flex') {
+      nav.style.display = 'none';
+    } else {
+      Object.assign(nav.style, {
+        display: 'flex', flexDirection: 'column',
+        position: 'absolute', top: '68px', left: '0', right: '0',
+        background: '#fff', padding: '16px 24px 24px',
+        boxShadow: '0 8px 24px rgba(0,0,0,0.1)', zIndex: '99'
+      });
+    }
+  }
+
+  // Active nav on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navAnchors = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 90) current = s.id; });
+    navAnchors.forEach(a => {
+      a.style.color = ''; a.style.background = '';
+      if (a.getAttribute('href') === '#' + current) {
+        a.style.color = 'var(--green)'; a.style.background = 'var(--green-light)';
+      }
+    });
+  });
+
+  // Form → WhatsApp
+  function submitWhatsApp() {
+    const name  = document.getElementById('f-name').value.trim();
+    const phone = document.getElementById('f-phone').value.trim();
+    const type  = document.getElementById('f-type').value;
+    const bill  = document.getElementById('f-bill').value;
+    const kw    = document.getElementById('f-kw').value;
+    const msg   = document.getElementById('f-msg').value.trim();
+    if (!name || !phone) {
+      alert('Please enter your name and mobile number to continue.');
+      return;
+    }
+    const text = [
+      '*New Solar Enquiry - Nature Care Advisors*',
+      '--------------------',
+      `*Name:* ${name}`,
+      `*Mobile:* ${phone}`,
+      `*Property Type:* ${type || 'Not specified'}`,
+      `*Monthly Bill:* ${bill || 'Not specified'}`,
+      `*System Size Needed:* ${kw || 'Not sure / Need advice'}`,
+      `*Message:* ${msg || '-'}`,
+      '--------------------',
+      'Kindly share the best solar option and PM Suryaghar Yojna subsidy details for my property. Thank you.'
+    ].join('\n');
+    window.open('https://wa.me/918469991098?text=' + encodeURIComponent(text), '_blank');
+  }
+</script>
+
+</body>
+</html>
